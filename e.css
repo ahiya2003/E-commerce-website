@@ -1,0 +1,56 @@
+a{
+    color: black;
+    text-decoration: none;
+    font-size: x-large;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 10px 20px;
+}
+.nikelogo img{
+    height: 90px;
+    object-fit: contain;
+}  
+.navlink{
+    display: flex;
+    gap: 10px;
+    font-size: 15px;
+    align-items: center;
+    justify-content: center;
+}  
+.navbar.a {
+    margin-right: 40px;
+    text-decoration: none;
+
+}
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.nav-icons{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.logo{
+    position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%; /* Size of Nike logo relative to container */
+  opacity: 0.1; /* Faint background effect */
+  z-index: 0;
+}
+.nike-logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.2; /* Light background effect */
+  z-index: 1;
+  width: 80%; /* Adjust size */
+  filter: brightness(0) saturate(100%); /* Makes it black */
